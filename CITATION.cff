@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "reviewer-response: point-by-point responses to peer review"
+abstract: "Turns a decision letter into a submittable point-by-point response: splits reviews into atomic numbered comments, triages them with the author before drafting, and keeps stated rebuttals firm rather than softening them into concessions. Includes the NIH A1 resubmission Introduction format, and refuses to work on reviews of other people's work."
+type: software
+authors:
+  - family-names: Decker
+    given-names: Stephen
+    alias: stdecker
+version: "0.1.0"
+date-released: "2026-12-12"
+license: GPL-3.0-or-later
+repository-code: "https://github.com/stdecker/reviewer-response"
+keywords:
+  - "peer review"
+  - "rebuttal"
+  - "manuscript revision"
+  - "grant resubmission"
+  - "Claude skill"
